@@ -1,0 +1,8 @@
+# 用户本地运行时生成的配置
+config.txt
+
+# 编译与打包产物
+*.pdb
+*.user
+*.zip
+dist/
